@@ -81,98 +81,98 @@
       "r_TT_pure_SW": 0.222,
       "r_TT_with_ISW25": 0.4244,
       "r_reion_shell_EE_BB_proxy": 0.4207,
-      "r_tensor_BB_reion_proxy": 0.001792
+      "r_tensor_BB_reion_proxy": 0.0017
     },
     {
       "ell": 3,
       "r_TT_pure_SW": 0.3761,
       "r_TT_with_ISW25": 0.4637,
       "r_reion_shell_EE_BB_proxy": 0.6582,
-      "r_tensor_BB_reion_proxy": 0.002804
+      "r_tensor_BB_reion_proxy": 0.002659
     },
     {
       "ell": 4,
       "r_TT_pure_SW": 0.5338,
       "r_TT_with_ISW25": 0.575,
       "r_reion_shell_EE_BB_proxy": 0.8569,
-      "r_tensor_BB_reion_proxy": 0.00365
+      "r_tensor_BB_reion_proxy": 0.003462
     },
     {
       "ell": 5,
       "r_TT_pure_SW": 0.683,
       "r_TT_with_ISW25": 0.7032,
       "r_reion_shell_EE_BB_proxy": 0.9985,
-      "r_tensor_BB_reion_proxy": 0.004254
+      "r_tensor_BB_reion_proxy": 0.004034
     },
     {
       "ell": 6,
       "r_TT_pure_SW": 0.8149,
       "r_TT_with_ISW25": 0.8238,
       "r_reion_shell_EE_BB_proxy": 1.0797,
-      "r_tensor_BB_reion_proxy": 0.004599
+      "r_tensor_BB_reion_proxy": 0.004362
     },
     {
       "ell": 7,
       "r_TT_pure_SW": 0.9241,
       "r_TT_with_ISW25": 0.927,
       "r_reion_shell_EE_BB_proxy": 1.108,
-      "r_tensor_BB_reion_proxy": 0.00472
+      "r_tensor_BB_reion_proxy": 0.004476
     },
     {
       "ell": 8,
       "r_TT_pure_SW": 1.0079,
       "r_TT_with_ISW25": 1.0076,
       "r_reion_shell_EE_BB_proxy": 1.0978,
-      "r_tensor_BB_reion_proxy": 0.004677
+      "r_tensor_BB_reion_proxy": 0.004435
     },
     {
       "ell": 9,
       "r_TT_pure_SW": 1.066,
       "r_TT_with_ISW25": 1.0643,
       "r_reion_shell_EE_BB_proxy": 1.0662,
-      "r_tensor_BB_reion_proxy": 0.004542
+      "r_tensor_BB_reion_proxy": 0.004307
     },
     {
       "ell": 10,
       "r_TT_pure_SW": 1.1002,
       "r_TT_with_ISW25": 1.098,
       "r_reion_shell_EE_BB_proxy": 1.0288,
-      "r_tensor_BB_reion_proxy": 0.004383
+      "r_tensor_BB_reion_proxy": 0.004156
     },
     {
       "ell": 11,
       "r_TT_pure_SW": 1.1136,
       "r_TT_with_ISW25": 1.1114,
       "r_reion_shell_EE_BB_proxy": 0.9974,
-      "r_tensor_BB_reion_proxy": 0.004249
+      "r_tensor_BB_reion_proxy": 0.004029
     },
     {
       "ell": 12,
       "r_TT_pure_SW": 1.1104,
       "r_TT_with_ISW25": 1.1085,
       "r_reion_shell_EE_BB_proxy": 0.9782,
-      "r_tensor_BB_reion_proxy": 0.004167
+      "r_tensor_BB_reion_proxy": 0.003952
     },
     {
       "ell": 15,
       "r_TT_pure_SW": 1.0473,
       "r_TT_with_ISW25": 1.0467,
       "r_reion_shell_EE_BB_proxy": 0.9895,
-      "r_tensor_BB_reion_proxy": 0.004215
+      "r_tensor_BB_reion_proxy": 0.003998
     },
     {
       "ell": 20,
       "r_TT_pure_SW": 0.9707,
       "r_TT_with_ISW25": 0.9709,
       "r_reion_shell_EE_BB_proxy": 1.0071,
-      "r_tensor_BB_reion_proxy": 0.00429
+      "r_tensor_BB_reion_proxy": 0.004069
     },
     {
       "ell": 30,
       "r_TT_pure_SW": 1.0125,
       "r_TT_with_ISW25": 1.0124,
       "r_reion_shell_EE_BB_proxy": 1.0031,
-      "r_tensor_BB_reion_proxy": 0.004273
+      "r_tensor_BB_reion_proxy": 0.004053
     }
   ],
   "wishart_low_ell_forecast": [

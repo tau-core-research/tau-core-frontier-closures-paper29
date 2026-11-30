@@ -109,8 +109,9 @@ def gate1_literature_benchmarks():
         else:
             r = math.sqrt(-disc)
             evals_lit = np.array([0.0, -gamma, -0.5 * gamma + 1j * r, -0.5 * gamma - 1j * r], dtype=complex)
-        idx_n = np.lexsort((evals_num.imag, evals_num.real))
-        idx_l = np.lexsort((evals_lit.imag, evals_lit.real))
+        # sort on rounded keys: complex-conjugate pairs share a real part up to round-off
+        idx_n = np.lexsort((np.round(evals_num.imag, 9), np.round(evals_num.real, 9)))
+        idx_l = np.lexsort((np.round(evals_lit.imag, 9), np.round(evals_lit.real, 9)))
         assert np.max(np.abs(evals_num[idx_n] - evals_lit[idx_l])) < 1e-12
 
     ev_z = np.sort(np.real(np.linalg.eigvals(gksl_qubit_liouvillian(1.0, 200.0))))

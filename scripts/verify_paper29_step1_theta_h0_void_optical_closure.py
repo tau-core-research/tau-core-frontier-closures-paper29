@@ -85,9 +85,9 @@ T0_CMB = 2.7255
 SUM_MNU_EV = 0.05919188
 NU_MASSES_TAU = (0.0, 0.00883118, 0.05036070)
 AS_PRESC_I = 2.101147596364881e-9
-NS_PRESC_I = 0.96199
+NS_PRESC_I = 0.96251  # complete Stewart-Lyth NLO (2026-11-29 audit N5; was 0.96199)
 AS_2FIELD = 2.1000000214981145e-9
-NS_2FIELD = 0.97216
+NS_2FIELD = 0.97239  # re-optimized minimax point log10 f_phi = -8.62 with complete NLO (2026-11-30; was 0.97256 at -8.80)
 
 OMEGA_B_TAU = 0.02240
 OMEGA_A_TAU = OMEGA_B_TAU * R_AB                              # 0.1202455510

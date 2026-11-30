@@ -575,7 +575,8 @@ def main():
             F7 += np.einsum("pa,pb->ab", D_mat, invCov_D)
 
         # Gate 3 symmetry check:
-        assert float(np.max(np.abs(F7 - F7.T))) < 1.0e-10
+        # relative tolerance: Fisher entries can be large, so compare to the matrix scale
+        assert float(np.max(np.abs(F7 - F7.T))) < 1.0e-10 * max(1.0, float(np.max(np.abs(F7))))
 
         # If dRW == 0 (Gate 3 unit-N test), F7[0, 0] == 0 identically => SNR == 0!
         if F7[0, 0] == 0.0:

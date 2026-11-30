@@ -398,7 +398,7 @@ def main() -> None:
     XI_PHI = M_STAR_GEV / M_R_TOT
     M_INF_GEV = (5.0 * math.sqrt(3.0) / (48.0 * math.pi)) * M_R_TOT
     N_STAR_P24 = 51.412
-    R_TENSOR_P24 = 0.00426
+    R_TENSOR_P24 = 0.00404  # complete Stewart-Lyth NLO (2026-11-29 audit N5; was 0.00426)
     K_PIVOT_MPC = 0.05
     CHI_LSS_MPC = 13870.0
     CHI_REION_MPC = 9000.0  # z_reion ~ 7.7
